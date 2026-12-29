@@ -4,6 +4,10 @@ A home-made 3D mouse for CAD. Moving the handle pans, zooms and rotates the mode
 
 <!-- Photo: save as images/build.jpg, then add ![The finished build](images/build.jpg) -->
 
+<img src="images/cad-assembly.png" width="320" alt="CAD view of the assembly">
+
+*SolidWorks assembly.*
+
 ## How it works
 
 An Arduino Pro Micro reads the sensors about 50 times a second and sends six axes over USB HID.
@@ -23,6 +27,18 @@ A button on pin 5 must be held for movement to be sent, so the model does not dr
 - Adafruit LSM6DSOX and LIS3MDL sensors, both on I2C
 - Potentiometer on A0
 - Push button between pin 5 and ground
+
+## Files
+
+```
+firmware/space_mouse/   Main sketch
+firmware/tests/         Sensor test sketches
+cad/                    SolidWorks assembly and its five parts
+print/                  STL files for the holder and the two plates
+images/                 CAD view
+```
+
+Open `cad/new desgn.SLDASM` for the whole design. The STL files were exported a few days before the last SolidWorks changes, so export fresh ones before printing.
 
 ## Running it
 
